@@ -1,0 +1,5 @@
+{
+  "name": "QR Code Studio",
+  "description": "An advanced QR code generator that allows users to create custom QR codes with unique styles, colors, and embedded logos. Features premium options like design templates, various shapes, and high-resolution exports.",
+  "requestFramePermissions": []
+}
