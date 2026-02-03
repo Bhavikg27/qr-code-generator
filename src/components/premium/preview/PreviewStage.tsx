@@ -28,8 +28,8 @@ export const PreviewStage: React.FC<PreviewStageProps> = ({ children, actions })
 
             {/* Main Stage Card */}
             <div className="relative z-10 transition-all duration-500 ease-out transform hover:scale-[1.02]">
-                <div className="absolute -inset-1 bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 rounded-[2rem] blur opacity-20 dark:opacity-30"></div>
-                <div className="relative bg-white dark:bg-slate-900 rounded-[1.75rem] p-6 shadow-2xl shadow-slate-200/50 dark:shadow-slate-950/50 ring-1 ring-slate-100 dark:ring-slate-800">
+                <div className="absolute -inset-1 bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 rounded-[2rem] blur opacity-20 dark:opacity-30 animate-pulse"></div>
+                <div className="relative bg-white/60 dark:bg-slate-900/60 backdrop-blur-2xl rounded-[1.75rem] p-6 shadow-2xl shadow-slate-200/50 dark:shadow-slate-950/50 ring-1 ring-white/50 dark:ring-slate-700/50 border border-white/20">
                     {children}
                 </div>
             </div>

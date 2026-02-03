@@ -128,10 +128,10 @@ export default function App() {
                 <h1 className="text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">QR Studio</h1>
             </div>
 
-            <div className="grid grid-cols-1 xl:grid-cols-2 gap-x-8 gap-y-8 items-start">
+            <div className="grid grid-cols-1 xl:grid-cols-2 gap-x-12 items-start">
 
                 {/* Column 1: Content & Templates */}
-                <div className="space-y-8">
+                <div className="space-y-8 xl:pr-12 xl:border-r border-slate-200/50 dark:border-slate-800/50">
                     <ControlSection title="Content" description="Destination URL or Text">
                         <Input
                             label="Data"
@@ -177,20 +177,20 @@ export default function App() {
                                 <Select
                                     label="Dot Pattern"
                                     value={qrOptions.dotsOptions.type}
-                                    onChange={e => handleNestedOptionChange('dotsOptions', 'type', e.target.value as DotType)}
+                                    onChange={(val) => handleNestedOptionChange('dotsOptions', 'type', val as DotType)}
                                     options={DOT_TYPES.map(t => ({ value: t, label: t.charAt(0).toUpperCase() + t.slice(1).replace('-', ' ') }))}
                                 />
                                 <div className="grid grid-cols-2 gap-3">
                                     <Select
                                         label="Corner Squares"
                                         value={qrOptions.cornersSquareOptions.type}
-                                        onChange={e => handleNestedOptionChange('cornersSquareOptions', 'type', e.target.value as CornerSquareType)}
+                                        onChange={(val) => handleNestedOptionChange('cornersSquareOptions', 'type', val as CornerSquareType)}
                                         options={CORNER_SQUARE_TYPES.map(t => ({ value: t, label: t.charAt(0).toUpperCase() + t.slice(1).replace('-', ' ') }))}
                                     />
                                     <Select
                                         label="Corner Dots"
                                         value={qrOptions.cornersDotOptions.type}
-                                        onChange={e => handleNestedOptionChange('cornersDotOptions', 'type', e.target.value as CornerDotType)}
+                                        onChange={(val) => handleNestedOptionChange('cornersDotOptions', 'type', val as CornerDotType)}
                                         options={CORNER_DOT_TYPES.map(t => ({ value: t, label: t.charAt(0).toUpperCase() + t.slice(1).replace('-', ' ') }))}
                                     />
                                 </div>
